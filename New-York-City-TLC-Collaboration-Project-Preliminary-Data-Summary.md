@@ -1,8 +1,6 @@
 # New York City TLC Collaboration Project Preliminary Data Summary
-
-***
 ![_e67ac066-8603-461d-a9bf-d8bd7d94ba23](https://github.com/r-kelleher/2023-New-York-City-TLC-Collaboration/assets/133666182/4829c6e0-2011-4b0f-972c-9a264df420cd)
-
+***
 # Executive Summary
 
 ## Tasks Completed
