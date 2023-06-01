@@ -1,6 +1,8 @@
+# New York City TLC Collaboration Project Preliminary Data Summary
+
+***
 ![_e67ac066-8603-461d-a9bf-d8bd7d94ba23](https://github.com/r-kelleher/2023-New-York-City-TLC-Collaboration/assets/133666182/4829c6e0-2011-4b0f-972c-9a264df420cd)
 
-# New York City TLC Collaboration Project Preliminary Data Summary
 # Executive Summary
 
 ## Tasks Completed
@@ -33,4 +35,3 @@ Based on our initial analysis, we recommend the following steps:
 5.	Predictive modeling: Upon completion of data preparation, we can proceed with predictive modeling. This will involve selecting the appropriate machine learning models, training, and testing these models, followed by model selection and validation.
 
 In conclusion, the initial data assessment has laid a robust foundation for further analysis and predictive model development. The unusual patterns identified will drive our investigative efforts in the next phase, which will be instrumental in ensuring the success of this project.
-
